@@ -1,0 +1,10 @@
+year,lender_type,loans_number,loans_value_ngn_bn,source
+2012,Commercial banks,25055,7.4,CBN Annual Report 2013
+2013,Commercial banks,19005,5.6,CBN Annual Report 2013
+2013,Microfinance banks,37272,3.8,Derived: 2013 total minus commercial banks (CBN Annual Report 2013)
+2015,Commercial banks,12462,4.9,CBN Annual Report 2015 (value printed as N4.9 million; N4.9 billion reconciles with total)
+2015,Microfinance banks,56974,6.5,CBN Annual Report 2015
+2017,Commercial banks,726,0.15,CBN Annual Report 2017
+2017,Microfinance banks,40615,5.7,CBN Annual Report 2017
+2019,Commercial banks,4,0.00376,CBN Annual Report 2019
+2019,Microfinance banks,28899,4.06,CBN Annual Report 2019

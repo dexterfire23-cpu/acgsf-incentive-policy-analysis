@@ -1,0 +1,13 @@
+year,loans_guaranteed_number,loans_guaranteed_value_ngn_bn,value_stat_bulletin_ngn_bn,loans_repaid_number,loans_repaid_value_ngn_bn,claims_settled_number,claims_settled_value_ngn_mn,number_note,source
+2010,,,7.84,,,,,,CBN Statistical Bulletin 2016 (value in NGN thousand: 7840496.63)
+2011,,,10.03,,,,,,CBN Statistical Bulletin 2016 (value in NGN thousand: 10028988.81)
+2012,48725,,9.33,,,,,Derived: 2013 count (56277) was reported as up 15.5% on 2012,CBN Annual Report 2013; CBN Statistical Bulletin 2016
+2013,56277,9.4,9.26,49510,8.7,376,52.2,,CBN Annual Report 2013 s.ACGSF; CBN Statistical Bulletin 2016
+2014,72322,12.9,12.46,47502,7.8,1029,148.4,,CBN Annual Report 2015 (prior-year comparison); CBN Statistical Bulletin 2016
+2015,69436,11.4,10.86,56671,9.5,206,30.7,,CBN Annual Report 2015; CBN Statistical Bulletin 2016
+2016,58548,8.1,8.10,63602,9.6,,,,CBN Annual Report 2017 (prior-year comparison); CBN Statistical Bulletin 2016
+2017,41341,5.85,,41075,5.95,263,8.3,,CBN Annual Report 2017 s.2.5.1
+2018,30612,4.38,,30372,5.48,373,7.17,,CBN Annual Report 2019 (prior-year comparison)
+2019,28903,4.07,,23888,3.43,208,7.08,,CBN Annual Report 2019 s.2.5.2
+2020,30267,4.32,,,,,,,ACGSF Board Chairman statement at 2020 Best Farmer awards (Vanguard/ThisDay Mar 2021)
+2021,31666,5.92,,,,,,,CBN statement at 2021 ACGSF Farmers Awards (Vanguard/BusinessDay Jun 2022)

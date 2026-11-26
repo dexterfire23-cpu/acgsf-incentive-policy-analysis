@@ -1,0 +1,169 @@
+year,dimension,category,metric,unit,value
+2012,Total,All,Loans guaranteed,count,48725.0
+2013,Total,All,Loans guaranteed,count,56277.0
+2013,Total,All,Loans guaranteed,NGN bn,9.4
+2013,Total,All,Loans repaid,count,49510.0
+2013,Total,All,Loans repaid,NGN bn,8.7
+2013,Total,All,Default claims settled,count,376.0
+2013,Total,All,Default claims settled,NGN mn,52.2
+2014,Total,All,Loans guaranteed,count,72322.0
+2014,Total,All,Loans guaranteed,NGN bn,12.9
+2014,Total,All,Loans repaid,count,47502.0
+2014,Total,All,Loans repaid,NGN bn,7.8
+2014,Total,All,Default claims settled,count,1029.0
+2014,Total,All,Default claims settled,NGN mn,148.4
+2015,Total,All,Loans guaranteed,count,69436.0
+2015,Total,All,Loans guaranteed,NGN bn,11.4
+2015,Total,All,Loans repaid,count,56671.0
+2015,Total,All,Loans repaid,NGN bn,9.5
+2015,Total,All,Default claims settled,count,206.0
+2015,Total,All,Default claims settled,NGN mn,30.7
+2016,Total,All,Loans guaranteed,count,58548.0
+2016,Total,All,Loans guaranteed,NGN bn,8.1
+2016,Total,All,Loans repaid,count,63602.0
+2016,Total,All,Loans repaid,NGN bn,9.6
+2017,Total,All,Loans guaranteed,count,41341.0
+2017,Total,All,Loans guaranteed,NGN bn,5.85
+2017,Total,All,Loans repaid,count,41075.0
+2017,Total,All,Loans repaid,NGN bn,5.95
+2017,Total,All,Default claims settled,count,263.0
+2017,Total,All,Default claims settled,NGN mn,8.3
+2018,Total,All,Loans guaranteed,count,30612.0
+2018,Total,All,Loans guaranteed,NGN bn,4.38
+2018,Total,All,Loans repaid,count,30372.0
+2018,Total,All,Loans repaid,NGN bn,5.48
+2018,Total,All,Default claims settled,count,373.0
+2018,Total,All,Default claims settled,NGN mn,7.17
+2019,Total,All,Loans guaranteed,count,28903.0
+2019,Total,All,Loans guaranteed,NGN bn,4.07
+2019,Total,All,Loans repaid,count,23888.0
+2019,Total,All,Loans repaid,NGN bn,3.43
+2019,Total,All,Default claims settled,count,208.0
+2019,Total,All,Default claims settled,NGN mn,7.08
+2020,Total,All,Loans guaranteed,count,30267.0
+2020,Total,All,Loans guaranteed,NGN bn,4.32
+2021,Total,All,Loans guaranteed,count,31666.0
+2021,Total,All,Loans guaranteed,NGN bn,5.92
+2012,Lender,Commercial banks,Loans guaranteed,count,25055.0
+2012,Lender,Commercial banks,Loans guaranteed,NGN bn,7.4
+2013,Lender,Commercial banks,Loans guaranteed,count,19005.0
+2013,Lender,Commercial banks,Loans guaranteed,NGN bn,5.6
+2013,Lender,Microfinance banks,Loans guaranteed,count,37272.0
+2013,Lender,Microfinance banks,Loans guaranteed,NGN bn,3.8
+2015,Lender,Commercial banks,Loans guaranteed,count,12462.0
+2015,Lender,Commercial banks,Loans guaranteed,NGN bn,4.9
+2015,Lender,Microfinance banks,Loans guaranteed,count,56974.0
+2015,Lender,Microfinance banks,Loans guaranteed,NGN bn,6.5
+2017,Lender,Commercial banks,Loans guaranteed,count,726.0
+2017,Lender,Commercial banks,Loans guaranteed,NGN bn,0.15
+2017,Lender,Microfinance banks,Loans guaranteed,count,40615.0
+2017,Lender,Microfinance banks,Loans guaranteed,NGN bn,5.7
+2019,Lender,Commercial banks,Loans guaranteed,count,4.0
+2019,Lender,Commercial banks,Loans guaranteed,NGN bn,0.00376
+2019,Lender,Microfinance banks,Loans guaranteed,count,28899.0
+2019,Lender,Microfinance banks,Loans guaranteed,NGN bn,4.06
+2013,Purpose,Food crops,Loans guaranteed,count,41551.0
+2013,Purpose,Livestock,Loans guaranteed,count,8365.0
+2013,Purpose,Mixed farming,Loans guaranteed,count,3772.0
+2013,Purpose,Fisheries,Loans guaranteed,count,1279.0
+2013,Purpose,Cash crops,Loans guaranteed,count,824.0
+2013,Purpose,Others,Loans guaranteed,count,486.0
+2015,Purpose,Food crops,Loans guaranteed,count,50444.0
+2015,Purpose,Food crops,Loans guaranteed,NGN bn,7.4
+2015,Purpose,Mixed farming,Loans guaranteed,count,5445.0
+2015,Purpose,Mixed farming,Loans guaranteed,NGN bn,0.8045
+2015,Purpose,Livestock,Loans guaranteed,count,5081.0
+2015,Purpose,Livestock,Loans guaranteed,NGN bn,1.4
+2015,Purpose,Cash crops,Loans guaranteed,count,2359.0
+2015,Purpose,Cash crops,Loans guaranteed,NGN bn,0.4076
+2015,Purpose,Fisheries,Loans guaranteed,count,1677.0
+2015,Purpose,Fisheries,Loans guaranteed,NGN bn,0.4851
+2015,Purpose,Others,Loans guaranteed,count,4430.0
+2015,Purpose,Others,Loans guaranteed,NGN bn,0.8292
+2017,Purpose,Food crops,Loans guaranteed,count,28774.0
+2017,Purpose,Food crops,Loans guaranteed,NGN bn,3.6
+2017,Purpose,Mixed farming,Loans guaranteed,count,4027.0
+2017,Purpose,Mixed farming,Loans guaranteed,NGN bn,0.41
+2017,Purpose,Livestock,Loans guaranteed,count,3188.0
+2017,Purpose,Livestock,Loans guaranteed,NGN bn,0.76
+2017,Purpose,Cash crops,Loans guaranteed,count,3036.0
+2017,Purpose,Cash crops,Loans guaranteed,NGN bn,0.52
+2017,Purpose,Fisheries,Loans guaranteed,count,1383.0
+2017,Purpose,Fisheries,Loans guaranteed,NGN bn,0.39
+2017,Purpose,Others,Loans guaranteed,count,933.0
+2017,Purpose,Others,Loans guaranteed,NGN bn,0.13
+2019,Purpose,Food crops,Loans guaranteed,count,16664.0
+2019,Purpose,Food crops,Loans guaranteed,NGN bn,1.95
+2019,Purpose,Mixed farming,Loans guaranteed,count,5093.0
+2019,Purpose,Mixed farming,Loans guaranteed,NGN bn,0.47
+2019,Purpose,Livestock,Loans guaranteed,count,2776.0
+2019,Purpose,Livestock,Loans guaranteed,NGN bn,0.72
+2019,Purpose,Cash crops,Loans guaranteed,count,2661.0
+2019,Purpose,Cash crops,Loans guaranteed,NGN bn,0.49
+2019,Purpose,Fisheries,Loans guaranteed,count,1047.0
+2019,Purpose,Fisheries,Loans guaranteed,NGN bn,0.31
+2019,Purpose,Others,Loans guaranteed,count,662.0
+2019,Purpose,Others,Loans guaranteed,NGN bn,0.13
+2004,Total,All,Interest drawback claims,count,774.0
+2004,Total,All,Interest drawback claims,NGN mn,4.55
+2005,Total,All,Interest drawback claims,count,8681.0
+2005,Total,All,Interest drawback claims,NGN mn,28.65
+2006,Total,All,Interest drawback claims,count,15796.0
+2006,Total,All,Interest drawback claims,NGN mn,48.73
+2007,Total,All,Interest drawback claims,count,20776.0
+2007,Total,All,Interest drawback claims,NGN mn,90.32
+2008,Total,All,Interest drawback claims,count,31149.0
+2008,Total,All,Interest drawback claims,NGN mn,140.49
+2009,Total,All,Interest drawback claims,count,15545.0
+2009,Total,All,Interest drawback claims,NGN mn,111.57
+2010,Total,All,Interest drawback claims,count,26416.0
+2010,Total,All,Interest drawback claims,NGN mn,208.46
+2012,Total,All,Interest drawback claims,count,46605.0
+2012,Total,All,Interest drawback claims,NGN mn,454.6
+2013,Total,All,Interest drawback claims,count,44280.0
+2013,Total,All,Interest drawback claims,NGN mn,469.1
+2016,Total,All,Interest drawback claims,count,25035.0
+2016,Total,All,Interest drawback claims,NGN mn,265.9
+2017,Total,All,Interest drawback claims,count,22035.0
+2017,Total,All,Interest drawback claims,NGN mn,199.2
+2018,Total,All,Interest drawback claims,count,14811.0
+2018,Total,All,Interest drawback claims,NGN mn,196.74
+2019,Total,All,Interest drawback claims,count,15019.0
+2019,Total,All,Interest drawback claims,NGN mn,194.67
+2013,State (Dec 2013 only),FCT Abuja,Loans guaranteed,count,55.0
+2013,State (Dec 2013 only),Abia,Loans guaranteed,count,5.0
+2013,State (Dec 2013 only),Adamawa,Loans guaranteed,count,191.0
+2013,State (Dec 2013 only),Akwa Ibom,Loans guaranteed,count,85.0
+2013,State (Dec 2013 only),Anambra,Loans guaranteed,count,46.0
+2013,State (Dec 2013 only),Bauchi,Loans guaranteed,count,163.0
+2013,State (Dec 2013 only),Bayelsa,Loans guaranteed,count,0.0
+2013,State (Dec 2013 only),Benue,Loans guaranteed,count,3.0
+2013,State (Dec 2013 only),Borno,Loans guaranteed,count,0.0
+2013,State (Dec 2013 only),Cross River,Loans guaranteed,count,136.0
+2013,State (Dec 2013 only),Delta,Loans guaranteed,count,235.0
+2013,State (Dec 2013 only),Ebonyi,Loans guaranteed,count,74.0
+2013,State (Dec 2013 only),Edo,Loans guaranteed,count,130.0
+2013,State (Dec 2013 only),Ekiti,Loans guaranteed,count,93.0
+2013,State (Dec 2013 only),Enugu,Loans guaranteed,count,111.0
+2013,State (Dec 2013 only),Gombe,Loans guaranteed,count,797.0
+2013,State (Dec 2013 only),Imo,Loans guaranteed,count,103.0
+2013,State (Dec 2013 only),Jigawa,Loans guaranteed,count,304.0
+2013,State (Dec 2013 only),Kaduna,Loans guaranteed,count,189.0
+2013,State (Dec 2013 only),Kano,Loans guaranteed,count,248.0
+2013,State (Dec 2013 only),Katsina,Loans guaranteed,count,561.0
+2013,State (Dec 2013 only),Kebbi,Loans guaranteed,count,1681.0
+2013,State (Dec 2013 only),Kogi,Loans guaranteed,count,27.0
+2013,State (Dec 2013 only),Kwara,Loans guaranteed,count,69.0
+2013,State (Dec 2013 only),Lagos,Loans guaranteed,count,0.0
+2013,State (Dec 2013 only),Nasarawa,Loans guaranteed,count,46.0
+2013,State (Dec 2013 only),Niger,Loans guaranteed,count,0.0
+2013,State (Dec 2013 only),Ogun,Loans guaranteed,count,36.0
+2013,State (Dec 2013 only),Ondo,Loans guaranteed,count,71.0
+2013,State (Dec 2013 only),Osun,Loans guaranteed,count,16.0
+2013,State (Dec 2013 only),Oyo,Loans guaranteed,count,0.0
+2013,State (Dec 2013 only),Plateau,Loans guaranteed,count,40.0
+2013,State (Dec 2013 only),Rivers,Loans guaranteed,count,17.0
+2013,State (Dec 2013 only),Sokoto,Loans guaranteed,count,0.0
+2013,State (Dec 2013 only),Taraba,Loans guaranteed,count,0.0
+2013,State (Dec 2013 only),Yobe,Loans guaranteed,count,169.0
+2013,State (Dec 2013 only),Zamfara,Loans guaranteed,count,82.0

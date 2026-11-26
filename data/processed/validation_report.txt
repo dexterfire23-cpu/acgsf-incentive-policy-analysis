@@ -1,0 +1,15 @@
+[PASS] Cumulative loans 2013-12 + annual [2014, 2015] = 1,001,299; reported 2015-12 = 1,001,299
+[PASS] Cumulative loans 2015-12 + annual [2016, 2017] = 1,101,188; reported 2017-12 = 1,101,188
+[PASS] Cumulative loans 2017-12 + annual [2018, 2019] = 1,160,703; reported 2019-12 = 1,160,703
+[PASS] 2013 lender split sums to 56,277; annual total 56,277
+[PASS] 2015 lender split sums to 69,436; annual total 69,436
+[PASS] 2017 lender split sums to 41,341; annual total 41,341
+[PASS] 2019 lender split sums to 28,903; annual total 28,903
+[PASS] 2013 purpose split sums to 56,277; annual total 56,277
+[PASS] 2015 purpose split sums to 69,436; annual total 69,436
+[PASS] 2017 purpose split sums to 41,341; annual total 41,341
+[PASS] 2019 purpose split sums to 28,903; annual total 28,903
+[NOTE] 2013 value: annual report N9.4bn vs statistical bulletin N9.26bn (gap +0.14bn, revisions)
+[NOTE] 2014 value: annual report N12.9bn vs statistical bulletin N12.46bn (gap +0.44bn, revisions)
+[NOTE] 2015 value: annual report N11.4bn vs statistical bulletin N10.86bn (gap +0.54bn, revisions)
+[NOTE] 2016 value: annual report N8.1bn vs statistical bulletin N8.1bn (gap +0.00bn, revisions)
